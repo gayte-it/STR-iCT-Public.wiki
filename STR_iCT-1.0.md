@@ -6,7 +6,4 @@
 
 [Correctif pour support multilingue d'ACS en version US WindowsAP_FIX.zip](https://github.com/gayte-it/STR-iCT-Public/files/12880438/WindowsAP_FIX.zip)
 
-
-[test](https://github.com/gayte-it/STR-iCT-Public/blob/main/IBMiAccess_v1r1_WindowsAP_English.zip)
-
 [Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf](https://github.com/gayte-it/STR-iCT-Public/files/12913044/Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf)
