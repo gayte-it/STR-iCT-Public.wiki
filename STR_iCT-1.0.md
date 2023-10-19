@@ -6,4 +6,8 @@
 
 [Correctif pour support multilingue d'ACS en version US WindowsAP_FIX.zip](https://github.com/gayte-it/STR-iCT-Public/files/12880438/WindowsAP_FIX.zip)
 
-[Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf](https://github.com/gayte-it/STR-iCT-Public/files/12913044/Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf)
+
+[Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf](https://github.com/gayte-it/STR-iCT-Public/files/13044395/Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf)
+
+
+[Document_installation_STR-iCT_1.0B.pdf](https://github.com/gayte-it/STR-iCT-Public/files/13044411/Document_installation_STR-iCT_1.0B.pdf)
