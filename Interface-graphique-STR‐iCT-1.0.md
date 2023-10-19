@@ -1,1 +1,1 @@
-Read.me
+L'exécutable de STR-iCT Interface graphique est disponible sur la section <>code de ce projet.
