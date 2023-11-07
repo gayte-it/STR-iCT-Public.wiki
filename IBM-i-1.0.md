@@ -9,14 +9,5 @@
 
 [Installeur_1.0B.zip](https://github.com/gayte-it/STR-iCT-Public/files/13044918/Installeur_1.0B.zip)
 
+[MENAGESAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/13281968/MENAGESAVF.zip)
 
-[FTPDSAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/13162480/FTPDSAVF.zip)
-
-
-[ADMSAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/13174465/ADMSAVF.zip)
-
-[SQLDSAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/13186471/SQLDSAVF.zip)
-
-
-
-[CPSAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/13278559/CPSAVF.zip)
