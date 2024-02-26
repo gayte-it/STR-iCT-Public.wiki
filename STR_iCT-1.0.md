@@ -4,9 +4,6 @@
 
 [IBM i 1.0](https://github.com/gayte-it/STR-iCT-Public/wiki/IBM-i-1.0)
 
-[Correctif pour support multilingue d'ACS en version US WindowsAP_FIX.zip](https://github.com/gayte-it/STR-iCT-Public/files/12880438/WindowsAP_FIX.zip)
-
-
 [Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf](https://github.com/gayte-it/STR-iCT-Public/files/13044395/Documentation_utilisateur_AUDJRN_STR-iCT_1.0A.pdf)
 
 
