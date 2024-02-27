@@ -9,5 +9,4 @@
 
 [Document_installation_STR-iCT_1.0B.pdf](https://github.com/gayte-it/STR-iCT-Public/files/13044411/Document_installation_STR-iCT_1.0B.pdf)
 
-[Documentation_utilisateur_AUDJRN_STR-iCT_1.0A-1.pdf](https://github.com/gayte-it/STR-iCT-Public/files/14422816/Documentation_utilisateur_AUDJRN_STR-iCT_1.0A-1.pdf)
 
