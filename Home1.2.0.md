@@ -1,3 +1,3 @@
-[Interface graphique]()
+[Interface graphique 1.2]()
 
-[IBMi]()
+[IBMi 1.2]()
