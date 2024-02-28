@@ -1,7 +1,8 @@
 # [Accueil] (https://github.com/gayte-it/STR-iCT-Public/wiki)
 
 
-[**STR-iCT 1.2**] (https://github.com/gayte-it/STR-iCT-Public/wiki/Home1.2.0)
+[STR-iCT 1.2]
+(https://github.com/gayte-it/STR-iCT-Public/wiki/Home1.2.0)
 
 
  
