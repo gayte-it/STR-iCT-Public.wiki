@@ -2,7 +2,7 @@
 
 [VM Ware 1.2]()
 
-[IBM i 1.2]()
+[IBM i 1.2](https://github.com/gayte-it/STR-iCT-Public/wiki/IBMi_v1.2)
 
 [Document installation](https://github.com/gayte-it/STR-iCT-Public/files/14436124/Document_installation_STR-iCT_1.2.0.pdf)
 
