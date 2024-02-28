@@ -4,4 +4,4 @@
 
 **STR-iCT 1.2**
 
-[Home]
+[Home](https://github.com/gayte-it/STR-iCT-Public/wiki/Home1.2.0)
