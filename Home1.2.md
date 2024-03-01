@@ -6,3 +6,7 @@
 
 [Document installation](https://github.com/gayte-it/STR-iCT-Public/files/14436124/Document_installation_STR-iCT_1.2.0.pdf)
 
+[Documentation_utilisateur_AUDJRN](https://github.com/gayte-it/STR-iCT-Public/files/14463516/Documentation_utilisateur_AUDJRN_STR-iCT_1.2.0.pdf)
+
+[Documentation_utilisateur_EXITPOINTS](https://github.com/gayte-it/STR-iCT-Public/files/14463525/Documentation_utilisateur_EXITPOINTS_STR-iCT_1.2.0.pdf)
+
