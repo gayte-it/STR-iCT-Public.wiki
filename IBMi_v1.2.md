@@ -6,4 +6,7 @@
 
 [DOSAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/14537259/DOSAVF.zip)
 
-[METRICSAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/14560857/METRICSAVF.zip)
+
+[X0SAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/14571373/X0SAVF.zip)
+
+[METRICSAVF.zip](https://github.com/gayte-it/STR-iCT-Public/files/14571374/METRICSAVF.zip)
