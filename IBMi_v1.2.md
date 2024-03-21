@@ -7,4 +7,4 @@
 
 [V1_2_B.zip](https://github.com/gayte-it/STR-iCT-Public/files/14670083/ISTA_V1.2B.zip)
 
-[ReadMe_StriCT_v1_2_B.txt](https://github.com/gayte-it/STR-iCT-Public/files/14692838/ReadMe_StriCT_v1_2_B.txt)
+[ReadMe_STRiCT_v1_2_B.txt](https://github.com/gayte-it/STR-iCT-Public/files/14692838/ReadMe_StriCT_v1_2_B.txt)
