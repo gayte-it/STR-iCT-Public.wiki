@@ -8,6 +8,8 @@ Produit :
 [ST_1_30.zip](https://github.com/user-attachments/files/15580235/ST_1_30.zip)
 
 
+[Document_installation_STR-iCT_1.3.0  (1).pdf](https://github.com/user-attachments/files/15623633/Document_installation_STR-iCT_1.3.0.1.pdf)
+
 
 
 
