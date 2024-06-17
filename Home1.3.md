@@ -8,4 +8,4 @@
 
 [Documentation_utilisateur_AUDJRN](https://gayteit.sharepoint.com/:b:/s/STR-iCT-Developpement/ERv6retqFaVElmjppYoDWBgBqzZKElijLCk1EIrW2YwdLw?e=l18G1g)
 
-[Documentation_utilisateur_EXITPOINTS](https://gayteit.sharepoint.com/:w:/s/STR-iCT-Developpement/EZW3MP4wJ1pDsL1zl5LzSo0BXjcWesRuDtw2yPAoLTCMdA?e=OZ9zUB)
+[Documentation_utilisateur_EXITPOINTS](https://gayteit.sharepoint.com/:b:/s/STR-iCT-Developpement/ERv6retqFaVElmjppYoDWBgBqzZKElijLCk1EIrW2YwdLw?e=CYExTJ)
